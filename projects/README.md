@@ -10,6 +10,8 @@ All examples are independent educational demonstrations using synthetic fixtures
 - [Business Performance Analytics](business-performance-analytics/): Analyze revenue, order completion, cancellation and channel-level performance from transactional data.
 - [Data Quality Framework](data-quality-framework/): Apply configurable completeness, uniqueness and domain rules with row-level failure evidence.
 
+- [Government-style Data Intake & Audit](government-data-intake/): Validate and consolidate fictional entity submissions with source lineage, duplicate detection and audit reporting.
+
 ## Additional industry examples — aviation
 
 - [Airline Data Warehouse](airline-data-warehouse/)
