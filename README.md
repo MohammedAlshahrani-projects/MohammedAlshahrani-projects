@@ -35,7 +35,6 @@ Independent, reproducible demonstrations with synthetic data.
 | [Vendor Reporting Automation](projects/vendor-reporting-automation) | Financial reconciliation and automation | 5 — reconciliation categories |
 | [Business Performance Analytics](projects/business-performance-analytics) | Sales and operational intelligence | 3,300 SAR — demo completed-order revenue |
 | [Data Quality Framework](projects/data-quality-framework) | Data quality and governance | 4 — configured demo checks |
-
 | [Government-style Data Intake & Audit](projects/government-data-intake) | Secure-file ingestion pattern and quality evidence | Synthetic audit trail |
 
 Additional domain-specific demonstrations are available in the [full project catalog](projects/).
