@@ -8,7 +8,7 @@
 
 ## About me
 
-I build data products that bridge operational systems and business decisions. My experience spans data management, business intelligence and airline data engineering, with a focus on robust data integration, SQL development, automated reporting and data quality.
+I build data products that bridge operational systems and business decisions. My experience spans data engineering, business intelligence and data management, with a focus on scalable data integration, SQL development, warehouse modeling, automated workflows and data quality across business domains.
 
 **Based in Saudi Arabia · B.Sc. Data Science · CDMP**
 
@@ -28,17 +28,19 @@ Independent, reproducible demonstrations with synthetic data.
 
 | Project | Business capability | Demo evidence |
 |---|---|---|
-| [Airline Data Warehouse](projects/airline-data-warehouse) | Revenue mart | 1,630 SAR — demo booking revenue |
-| [Aviation Reporting Pipeline](projects/aviation-reporting-pipeline) | JSON + rejects | 3 / 3 — accepted demo records |
-| [Vendor Reporting Automation](projects/vendor-reporting-automation) | Exception report | 5 — reconciliation categories |
-| [Airline Operations Analytics](projects/airline-operations-analytics) | JSON | 88.89% — demo load factor |
-| [Data Quality Framework](projects/data-quality-framework) | Quality report | 4 — configured demo checks |
+| [Sales Data Warehouse](projects/sales-data-warehouse) | Dimensional modeling and revenue reporting | 3,300 SAR — demo net sales |
+| [Enterprise Data Pipeline](projects/enterprise-data-pipeline) | Data integration and validation | 3 / 4 — accepted demo events |
+| [Vendor Reporting Automation](projects/vendor-reporting-automation) | Financial reconciliation and automation | 5 — reconciliation categories |
+| [Business Performance Analytics](projects/business-performance-analytics) | Sales and operational intelligence | 3,300 SAR — demo completed-order revenue |
+| [Data Quality Framework](projects/data-quality-framework) | Data quality and governance | 4 — configured demo checks |
+
+Additional domain-specific demonstrations are available in the [full project catalog](projects/).
 
 ## Professional background
 
 | Role | Focus |
 |---|---|
-| Data Engineer | Airline data platforms, integration and reporting pipelines |
+| Data Engineer | Data warehouse development, ETL/ELT pipelines, API integrations and reporting automation |
 | BI Developer | Analytical models, reporting and SQL development |
 | Data Management Engineer | Data governance, quality and business data requirements |
 
@@ -58,7 +60,7 @@ Independent, reproducible demonstrations with synthetic data.
 Each project includes its own setup instructions, sample input, expected output and automated unit tests. Python 3.10+; no third-party packages needed.
 
 ```bash
-cd projects/airline-data-warehouse
+cd projects/sales-data-warehouse
 python main.py
 python -m unittest discover -s tests -v
 ```

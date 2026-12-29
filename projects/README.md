@@ -1,11 +1,19 @@
 # Project catalog
 
-All examples use synthetic fixtures and Python 3.10+ standard-library tooling.
+All examples are independent educational demonstrations using synthetic fixtures. Python 3.10+; standard-library tooling.
 
-- [Airline Data Warehouse](airline-data-warehouse/): A relational star schema with route, channel and date dimensions; booking-level facts; validated, repeatable upserts.
-- [Aviation Reporting Pipeline](aviation-reporting-pipeline/): Filter flight events by date, validate capacity and status, deduplicate flight IDs and export an API-ready JSON file.
+## Cross-industry featured projects
+
+- [Sales Data Warehouse](sales-data-warehouse/): Model retail transactions into a dimensional warehouse with reusable date, product and channel dimensions.
+- [Enterprise Data Pipeline](enterprise-data-pipeline/): Validate, deduplicate and transform business events into a daily JSON payload with exception records.
 - [Vendor Reporting Automation](vendor-reporting-automation/): Match transaction identifiers, compare exact decimal amounts and classify missing records, duplicates and mismatches.
-- [Airline Operations Analytics](airline-operations-analytics/): Aggregate by route with distinct operated-flight and scheduled-flight denominators.
-- [Data Quality Framework](data-quality-framework/): A configurable rules engine for required values, uniqueness and allowed domains, with row-level failure evidence.
+- [Business Performance Analytics](business-performance-analytics/): Analyze revenue, order completion, cancellation and channel-level performance from transactional data.
+- [Data Quality Framework](data-quality-framework/): Apply configurable completeness, uniqueness and domain rules with row-level failure evidence.
+
+## Additional industry examples — aviation
+
+- [Airline Data Warehouse](airline-data-warehouse/)
+- [Aviation Reporting Pipeline](aviation-reporting-pipeline/)
+- [Airline Operations Analytics](airline-operations-analytics/)
 
 [Back to profile](../README.md)

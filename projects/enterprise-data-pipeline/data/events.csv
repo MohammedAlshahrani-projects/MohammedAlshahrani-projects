@@ -1,0 +1,6 @@
+event_id,date,source,status,amount_sar
+E001,2026-01-01,ERP,posted,1200.00
+E002,2026-01-01,CRM,pending,450.00
+E003,2026-01-01,POS,posted,150.00
+E003,2026-01-01,POS,posted,150.00
+E004,2026-01-02,ERP,posted,320.00
