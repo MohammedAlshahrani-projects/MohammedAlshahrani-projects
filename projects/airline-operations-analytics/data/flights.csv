@@ -1,0 +1,5 @@
+flight_id,route,date,scheduled_minutes,actual_minutes,status,seats,passengers
+F101,JED-RUH,2026-01-01,480,488,operated,180,160
+F102,RUH-DMM,2026-01-01,600,625,operated,180,150
+F103,JED-RUH,2026-01-01,720,720,cancelled,180,0
+F104,JED-RUH,2026-01-02,480,482,operated,180,170

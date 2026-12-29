@@ -1,0 +1,23 @@
+[
+  {
+    "column": "customer_id",
+    "type": "required"
+  },
+  {
+    "column": "customer_id",
+    "type": "unique"
+  },
+  {
+    "column": "country",
+    "type": "required"
+  },
+  {
+    "column": "channel",
+    "type": "allowed",
+    "values": [
+      "web",
+      "agency",
+      "app"
+    ]
+  }
+]

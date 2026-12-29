@@ -1,0 +1,4 @@
+customer_id,channel,country
+C001,web,SA
+C002,agency,SA
+C002,invalid,

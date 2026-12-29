@@ -1,0 +1,4 @@
+booking_id,date,route,channel,passengers,revenue_sar
+B001,2026-01-01,JED-RUH,web,2,600
+B002,2026-01-01,JED-RUH,agency,1,280
+B003,2026-01-02,RUH-DMM,web,3,750
