@@ -1,35 +1,68 @@
-# Mohammed Alshahrani
+<div align="center">
+  <img src="assets/profile-banner.svg" alt="Mohammed Alshahrani — Data Engineer | Reliable data. Practical automation. Clear decisions." width="100%">
+  <p><strong>Data Engineer · Business Intelligence · Automation</strong></p>
+  <p><a href="https://mohammedalshahrani-projects.github.io/MohammedAlshahrani-projects/">Portfolio website</a> · <a href="#selected-projects">Selected projects</a> · <a href="#professional-background">Experience</a></p>
+</div>
 
-**Data Engineer · BI Developer · Data Automation & Analytics**
+---
 
-I build reliable data pipelines, analytical data models and automation that turn operational data into useful business decisions. My background spans data management, business intelligence and airline data engineering in Saudi Arabia.
+## About me
 
-## Technical toolkit
+I build data products that bridge operational systems and business decisions. My experience spans data management, business intelligence and airline data engineering, with a focus on robust data integration, SQL development, automated reporting and data quality.
 
-`Python` · `SQL` · `Azure Synapse` · `SQL Server` · `ETL/ELT` · `Power BI` · `REST APIs` · `Data Quality` · `Data Governance`
+**Based in Saudi Arabia · B.Sc. Data Science · CDMP**
 
-## Featured projects
+## Engineering toolkit
 
-| Project | What it demonstrates | Stack |
+| Domain | Tools and practices |
+|---|---|
+| Data engineering | Python, SQL, ETL/ELT, Azure Synapse, SQL Server |
+| Data integration | REST APIs, file ingestion, validation, reconciliation |
+| Analytics | Power BI, Tableau, DAX, dimensional modeling, KPI design |
+| Governance | Data quality, metadata, data management, CDMP |
+| Delivery | Git, documentation, repeatable tests, stakeholder requirements |
+
+## Selected projects
+
+Independent, reproducible demonstrations with synthetic data.
+
+| Project | Business capability | Demo evidence |
 |---|---|---|
-| [Airline Data Warehouse](projects/airline-data-warehouse) | Reproducible star schema from synthetic bookings | SQL · Python · dimensional modeling |
-| [Aviation Reporting Pipeline](projects/aviation-reporting-pipeline) | Validate flight events and export a daily API-ready payload | Python · ETL · JSON |
-| [Vendor Reporting Automation](projects/vendor-reporting-automation) | Automated reconciliation and exception reporting | Python · CSV · Decimal |
-| [Airline Operations Analytics](projects/airline-operations-analytics) | Route-level punctuality, cancellation and load-factor metrics | Python · KPIs |
-| [Data Quality Framework](projects/data-quality-framework) | Configurable completeness, uniqueness and domain checks | Python · governance · testing |
-
-[Portfolio website source](docs/index.html)
+| [Airline Data Warehouse](projects/airline-data-warehouse) | Revenue mart | 1,630 SAR — demo booking revenue |
+| [Aviation Reporting Pipeline](projects/aviation-reporting-pipeline) | JSON + rejects | 3 / 3 — accepted demo records |
+| [Vendor Reporting Automation](projects/vendor-reporting-automation) | Exception report | 5 — reconciliation categories |
+| [Airline Operations Analytics](projects/airline-operations-analytics) | JSON | 88.89% — demo load factor |
+| [Data Quality Framework](projects/data-quality-framework) | Quality report | 4 — configured demo checks |
 
 ## Professional background
 
-- Data engineering: warehouse development, data integration and operational reporting.
-- BI development: reporting, analytical models and performance optimization.
-- Data management: data quality, governance and business data requirements.
-- B.Sc. Data Science, University of Jeddah.
-- Certified Data Management Professional (CDMP).
+| Role | Focus |
+|---|---|
+| Data Engineer | Airline data platforms, integration and reporting pipelines |
+| BI Developer | Analytical models, reporting and SQL development |
+| Data Management Engineer | Data governance, quality and business data requirements |
 
-## Let's collaborate
+**Education:** B.Sc. Data Science, University of Jeddah.
 
-Interested in data engineering, reporting automation, business intelligence and consulting projects. Connect via my [GitHub profile](https://github.com/MohammedAlshahrani-projects).
+**Professional development:** CDMP, ISO 8000 Master Data Quality Manager, IBM Business Intelligence Analyst, Google Advanced Data Analytics.
 
-> Featured projects are independent educational demonstrations using synthetic data. They are not employer systems or production extracts.
+## Engineering principles
+
+- Make data definitions explicit and results reproducible.
+- Validate inputs, preserve traceability and handle exceptions.
+- Automate repetitive work with maintainable code.
+- Measure business value against agreed requirements.
+
+## Run the projects
+
+Each project includes its own setup instructions, sample input, expected output and automated unit tests. Python 3.10+; no third-party packages needed.
+
+```bash
+cd projects/airline-data-warehouse
+python main.py
+python -m unittest discover -s tests -v
+```
+
+[Explore the portfolio](https://mohammedalshahrani-projects.github.io/MohammedAlshahrani-projects/) · [Browse all projects](https://github.com/MohammedAlshahrani-projects/MohammedAlshahrani-projects/tree/main/projects)
+
+> All public examples are independent educational reference implementations, not employer systems or client deployments. Metrics describe synthetic fixtures, not real-world performance or customer outcomes.
